@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 0 1050 740"><defs><ellipse id="o" rx="540" ry="244" fill="none" stroke="#52dab0" stroke-opacity=".35"/></defs><g transform="translate(460 365) rotate(-30)">
+<use href="#o" transform="rotate(0) scale(1 1.00)"/>
+<use href="#o" transform="rotate(1) scale(1 1.01)"/>
+<use href="#o" transform="rotate(2) scale(1 1.02)"/>
+<use href="#o" transform="rotate(3) scale(1 1.03)"/>
+<use href="#o" transform="rotate(4) scale(1 1.04)"/>
+<use href="#o" transform="rotate(5) scale(1 1.05)"/>
+<use href="#o" transform="rotate(6) scale(1 1.06)"/>
+<use href="#o" transform="rotate(7) scale(1 1.07)"/>
+<use href="#o" transform="rotate(8) scale(1 1.08)"/>
+<use href="#o" transform="rotate(9) scale(1 1.09)"/>
+<use href="#o" transform="rotate(10) scale(1 1.10)"/>
+</g></svg>
